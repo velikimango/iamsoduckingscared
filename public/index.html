@@ -1,43 +1,186 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сарсенбай Расул — Портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+</head>
+<body>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      
+      <ul class="nav-links">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#projects">Проекты</a></li>
+        <li><a href="#skills">Навыки</a></li>
+        <li><a href="#contact">Контакт</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Связаться</a>
+      <button class="nav-burger" id="burger" aria-label="Меню">
+        <svg id="burger-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="close-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile">
+      <a href="#about"    onclick="closeMobile()">Обо мне</a>
+      <a href="#projects" onclick="closeMobile()">Проекты</a>
+      <a href="#skills"   onclick="closeMobile()">Навыки</a>
+      <a href="#contact"  onclick="closeMobile()">Контакт</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-glow-l"></div>
+    <div class="hero-glow-r"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><span class="hero-badge-dot"></span>Открыт к предложениям</div>
+      <h1 class="hero-name">Сарсенбай<br><span class="colored">Расул</span></h1>
+      <p class="hero-sub">Frontend разработчик и дизайнер интерфейсов. Строю продукты, которыми приятно пользоваться — отчернавика до последнего пикселя.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">Посмотреть работы <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        <a href="#contact" class="btn-ghost">Написать мне</a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" class="hero-social-link" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+        <a href="#" class="hero-social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#" class="hero-social-link" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">01 — Обо мне</p>
+          <h2 class="section-title">Код как<br><span class="grad-text">ремесло</span></h2><br>
+          <p class="about-body">с 6 лет начал изучать мир технологии.</p>
+          <p class="about-body">Начинал с Python в школе, вырос до html ,css, js. Открыт к новым проектам.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><div class="stat-num">с 6</div><div class="stat-label">лет начал изучение</div></div>
+          <div class="stat-card"><div class="stat-num">5+</div><div class="stat-label">проектов на roblox LUA</div></div>
+          <div class="stat-card"><div class="stat-num">500+</div><div class="stat-label">сумарных визитов</div></div>
+          <div class="stat-card"><div class="stat-num">участник</div><div class="stat-label"> EliteHeat</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">02 — Проекты</p>
+        <h2 class="section-title">Избранные работы</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card card-blue">
+          <div class="project-meta"><span class="project-year" style="color:#5b8af5">2024</span><a href="#" class="project-ext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
+          <h3 class="project-title"> EliteHeat</h3>
+          <p class="project-desc">Сайт для обучение програмирование даже для тех кто далёк от мира IT.</p>
+          <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Python</span><span class="tag">TensorFlow</span></div>
+        </article>
+        <article class="project-card card-violet">
+          <div class="project-meta"><span class="project-year" style="color:#9d6ff7">2024</span><a href="#" class="project-ext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
+          <h3 class="project-title">Anomaly forest </h3>
+          <p class="project-desc">Выживайте в лесу в котором вы не одни .</p>
+          <div class="project-tags"><span class="tag">LUA</span></div>
+        </article>
+        <article class="project-card card-indigo">
+          <div class="project-meta"><span class="project-year" style="color:#7ca3ff">2023</span><a href="#" class="project-ext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
+          <h3 class="project-title">конвентер валют</h3>
+          <p class="project-desc">простой конвентер валют</p>
+          <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">html</span><span class="tag">css</span></div>
+        </article>
+        <article class="project-card card-dark">
+          <div class="project-meta"><span class="project-year" style="color:#b87fff">2023</span><a href="#" class="project-ext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
+          <h3 class="project-title">ivan zolo simulator</h3>
+          <p class="project-desc">симулятор доната ивану золо.</p>
+          <div class="project-tags"><span class="tag">godotscript</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">03 — Навыки</p>
+        <h2 class="section-title">Стек технологий</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card"><div class="skill-cat">Frontend</div><ul class="skill-list"><li class="skill-item"><span class="skill-dot"></span>React / Next.js</li><li class="skill-item"><span class="skill-dot"></span>TypeScript</li><li class="skill-item"><span class="skill-dot"></span>Tailwind CSS</li><li class="skill-item"><span class="skill-dot"></span>Framer Motion</li></ul></div>
+        <div class="skill-card"><div class="skill-cat">общение </div><ul class="skill-list"><li class="skill-item"><span class="skill-dot"></span>могу пошутить в нужный момент</li><li class="skill-item"><span class="skill-dot"></span>умею выслушивать чужую позитцию</li><li class="skill-item"><span class="skill-dot"></span>готов признать если я в чёмто не прав</li><li class="skill-item"><span class="skill-dot"></span>могу слушать собеседника</li></ul></div>
+        <div class="skill-card"><div class="skill-cat">roblox Lua (базовый)</div><ul class="skill-list"><li class="skill-item"><span class="skill-dot"></span>tweenservise</li><li class="skill-item"><span class="skill-dot"></span>remote event</li><li class="skill-item"><span class="skill-dot"></span>building</li></div>
+        <div class="skill-card"><div class="skill-cat">Дизайн</div><ul class="skill-list"><li class="skill-item"><span class="skill-dot"></span>Figma</li><li class="skill-item"><span class="skill-dot"></span>Prototyping</li><li class="skill-item"><span class="skill-dot"></span>Design Systems</li><li class="skill-item"><span class="skill-dot"></span>Motion</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-glow"></div>
+    <div class="contact-inner">
+      <p class="section-label">04 — Контакт</p>
+      <h2 class="section-title" style="margin-bottom:16px">Давайте работать<br><span class="grad-text">вместе</span></h2>
+      <p class="contact-sub">Есть проект? Хочу услышать о нём. Отвечаю в течение 24 часов.</p>
+      <form class ="form"action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="8e4827e0-0167-4cd2-885f-25516e7d2a9a">
+      <input class="form-success-body" type="text" name="name" required>
+      <input  class="contact" type="email" name="email" required>
+      <textarea class="message"  name="message" required></textarea>
+      <button class="form-success" type="submit">Submit</button>
+      </form>
+      <div class="form-success" id="form-success">
+        <div class="form-success-icon">✓</div>
+        <div class="form-success-title">Сообщение отправлено!</div>
+        <div class="form-success-body">Свяжусь с вами в ближайшее время.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">© 2026 Сарсенбай Расул. Все права защищены.</span>
+      <div class="footer-icons">
+        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById("nav");
+    window.addEventListener("scroll", () => { nav.classList.toggle("scrolled", window.scrollY > 60); }, { passive: true });
+
+    const burger = document.getElementById("burger");
+    const mobileNav = document.getElementById("nav-mobile");
+    const burgerIcon = document.getElementById("burger-icon");
+    const closeIcon = document.getElementById("close-icon");
+    let open = false;
+    burger.addEventListener("click", () => {
+      open = !open;
+      mobileNav.classList.toggle("open", open);
+      burgerIcon.style.display = open ? "none" : "block";
+      closeIcon.style.display = open ? "block" : "none";
+    });
+    function closeMobile() {
+      open = false; mobileNav.classList.remove("open");
+      burgerIcon.style.display = "block"; closeIcon.style.display = "none";
+    }
+    function submitForm(e) {
+      e.preventDefault();
+      document.getElementById("contact-form").style.display = "none";
+      document.getElementById("form-success").style.display = "block";
+    }
+  </script>
+</body>
 </html>
